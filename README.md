@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/niteshsaini9568/DSA/tree/main/3731-find-missing-elements/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/niteshsaini9568/DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/niteshsaini9568/DSA/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/niteshsaini9568/DSA/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/niteshsaini9568/DSA/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/niteshsaini9568/DSA/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/niteshsaini9568/DSA/tree/main/3886-sum-of-sortable-integers/) | Hard |
@@ -406,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/niteshsaini9568/DSA/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/niteshsaini9568/DSA/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/niteshsaini9568/DSA/tree/main/3886-sum-of-sortable-integers/) | Hard |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
